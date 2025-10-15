@@ -1,0 +1,10 @@
+{
+  "id": "string",
+  "results": [
+    {
+      "metric": "string",
+      "score": "float"
+    }
+  ],
+  "s3_file": "string"
+}

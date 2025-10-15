@@ -1,0 +1,12 @@
+{
+"id": "string",
+"question": "string",
+“answer”: “string”
+"ground_truth_answer": "string",
+"expected_documents": "array of string",
+"category": "string",
+"difficulty": "string", "expected_topics": "array of string",
+"business_criticality": "string",
+"evaluation_notes": "string",
+"key_concepts": "array of string"
+}
